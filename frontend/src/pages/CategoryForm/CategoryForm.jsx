@@ -12,7 +12,6 @@ const initialFormData = {
   monthlyLimit: '',
 };
 
-// Serve para criar (/categories/new) e para editar (/categories/:id/edit).
 function CategoryForm() {
   const navigate = useNavigate();
   const { id } = useParams();

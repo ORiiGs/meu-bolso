@@ -21,7 +21,6 @@ import lombok.RequiredArgsConstructor;
 @RequiredArgsConstructor
 public class TransactionService {
 
-    // Mais recentes primeiro; no mesmo dia, o último cadastrado primeiro.
     public static final Comparator<Transaction> NEWEST_FIRST =
             Comparator.comparing(Transaction::getDate).thenComparing(Transaction::getId).reversed();
 
@@ -79,7 +78,6 @@ public class TransactionService {
     }
 
     private void fillFields(Transaction transaction, TransactionRequestDTO requestDTO, AppUser appUser) {
-        // findOwned impede usar a categoria de outro usuário.
         Category category = categoryService.findOwned(requestDTO.getCategoryId(), appUser);
 
         transaction.setDescription(requestDTO.getDescription().trim());

@@ -44,7 +44,6 @@ public class Transaction {
     @Column(nullable = false)
     private TransactionType type;
 
-    // Só o dia (sem horário), para não ter problema de fuso.
     @Column(nullable = false)
     private LocalDate date;
 

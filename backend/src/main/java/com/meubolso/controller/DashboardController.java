@@ -19,7 +19,6 @@ public class DashboardController {
 
     private final DashboardService dashboardService;
 
-    // Exemplo: GET /dashboard?month=2026-12
     @GetMapping
     public DashboardResponseDTO getDashboard(
             @RequestParam(required = false) String month,

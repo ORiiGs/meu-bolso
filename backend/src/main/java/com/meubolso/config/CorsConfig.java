@@ -9,7 +9,6 @@ import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 
-// Libera o frontend (local e publicado) para chamar a API pelo navegador.
 @Configuration
 public class CorsConfig {
 

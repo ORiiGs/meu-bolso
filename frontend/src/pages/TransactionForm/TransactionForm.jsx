@@ -21,7 +21,6 @@ const initialFormData = {
   categoryId: '',
 };
 
-// Serve para criar (/transactions/new) e para editar (/transactions/:id/edit).
 function TransactionForm() {
   const navigate = useNavigate();
   const { id } = useParams();

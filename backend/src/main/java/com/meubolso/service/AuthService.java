@@ -59,7 +59,6 @@ public class AuthService {
         return new AuthResponseDTO(tokenService.generateToken(appUser), toUserResponse(appUser));
     }
 
-    // " Pedro@X.com " e "pedro@x.com" são o mesmo e-mail.
     private String normalizeEmail(String email) {
         return email.trim().toLowerCase();
     }

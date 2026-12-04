@@ -2,8 +2,6 @@ import { formatCurrency } from '../../utils/format';
 
 import './CategoryBars.css';
 
-// Gráfico de barras feito só com CSS: a largura de cada barra é
-// proporcional ao maior gasto do mês.
 function CategoryBars({ categories }) {
   if (categories.length === 0) {
     return <p className="category-bars__empty">Nenhum gasto neste mês.</p>;

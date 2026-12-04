@@ -53,7 +53,6 @@ public class DashboardService {
                 .reduce(BigDecimal.ZERO, BigDecimal::add);
     }
 
-    // Soma os gastos (saídas) de cada categoria e marca as que passaram do limite.
     private List<CategorySummaryDTO> summarizeExpensesByCategory(List<Transaction> transactions) {
         Map<Category, BigDecimal> totals = transactions.stream()
                 .filter(transaction -> transaction.getType() == TransactionType.EXPENSE)

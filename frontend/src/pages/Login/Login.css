@@ -1,5 +1,3 @@
-/* Usado pelas telas de Login e de Cadastro. */
-
 .auth-page {
   display: grid;
   grid-template-columns: 1.1fr 1fr;

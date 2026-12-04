@@ -30,7 +30,6 @@ public class TransactionController {
 
     private final TransactionService transactionService;
 
-    // Exemplo: GET /transactions?month=2026-12
     @GetMapping
     public List<TransactionResponseDTO> findByMonth(
             @RequestParam(required = false) String month,

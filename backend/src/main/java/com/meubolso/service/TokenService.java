@@ -31,7 +31,6 @@ public class TokenService {
                 .sign(Algorithm.HMAC256(secret));
     }
 
-    // Retorna o e-mail do usuário se o token for válido, ou null se for inválido/expirado.
     public String validateToken(String token) {
         try {
             return JWT.require(Algorithm.HMAC256(secret))

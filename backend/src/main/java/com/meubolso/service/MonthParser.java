@@ -5,7 +5,6 @@ import java.time.format.DateTimeParseException;
 
 import com.meubolso.exception.BadRequestException;
 
-// Converte "2026-12" em YearMonth. Sem valor, usa o mês atual.
 public final class MonthParser {
 
     private MonthParser() {

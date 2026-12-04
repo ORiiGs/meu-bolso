@@ -1,6 +1,5 @@
 import './StatCard.css';
 
-// Card com um número do resumo (ex.: "Entrou R$ 1.500,00").
 function StatCard({ label, value, variant = 'neutral', icon }) {
   return (
     <article className={`stat-card stat-card--${variant}`}>

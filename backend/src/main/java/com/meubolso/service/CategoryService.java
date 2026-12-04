@@ -54,13 +54,10 @@ public class CategoryService {
     public void delete(Long id, AppUser appUser) {
         Category category = findOwned(id, appUser);
 
-        // Apaga primeiro os lançamentos da categoria, depois a categoria.
         transactionRepository.deleteByCategory(category);
         categoryRepository.delete(category);
     }
 
-    // Busca a categoria garantindo que ela pertence ao usuário logado.
-    // Se for de outra pessoa, responde como se não existisse.
     public Category findOwned(Long id, AppUser appUser) {
         return categoryRepository.findByIdAndUser(id, appUser)
                 .orElseThrow(() -> new ResourceNotFoundException("Categoria não encontrada"));

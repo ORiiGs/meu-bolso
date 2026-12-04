@@ -60,8 +60,6 @@ h1 {
   letter-spacing: -0.02em;
 }
 
-/* ---------- Botões ---------- */
-
 .button {
   display: inline-flex;
   align-items: center;
@@ -114,8 +112,6 @@ h1 {
   font-size: 0.88rem;
 }
 
-/* ---------- Layout das telas logadas ---------- */
-
 .app-layout {
   display: flex;
   min-height: 100vh;
@@ -166,8 +162,6 @@ h1 {
   padding: 24px;
 }
 
-/* ---------- Mensagens (carregando, erro, vazio) ---------- */
-
 .feedback {
   padding: 18px 20px;
   border-radius: var(--radius-md);
@@ -206,8 +200,6 @@ h1 {
   margin-bottom: 20px;
   color: var(--text-muted);
 }
-
-/* ---------- Formulários ---------- */
 
 .form {
   display: flex;
@@ -272,8 +264,6 @@ h1 {
   gap: 10px;
   margin-top: 6px;
 }
-
-/* ---------- Valores ---------- */
 
 .amount--income {
   color: var(--income);

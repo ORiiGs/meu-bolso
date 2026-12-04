@@ -22,7 +22,6 @@ public class RegisterRequestDTO {
     @Size(min = 6, message = "A senha deve ter pelo menos 6 caracteres")
     private String password;
 
-    // Tira os espaços do começo e do fim antes da validação.
     public void setEmail(String email) {
         this.email = email == null ? null : email.trim();
     }

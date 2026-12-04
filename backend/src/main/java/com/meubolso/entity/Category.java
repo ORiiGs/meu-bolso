@@ -34,7 +34,6 @@ public class Category {
     @Column(nullable = false, length = 7)
     private String color;
 
-    // Limite de gasto por mês. Pode ficar vazio (sem limite).
     @Column(precision = 12, scale = 2)
     private BigDecimal monthlyLimit;
 
