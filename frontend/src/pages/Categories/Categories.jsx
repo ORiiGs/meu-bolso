@@ -74,7 +74,10 @@ function Categories() {
           <section className="card empty-state">
             <span>🗂️</span>
             <h2>Nenhuma categoria ainda.</h2>
-            <p>Crie categorias como Mercado, Transporte ou Salário para organizar seus lançamentos.</p>
+            <p>
+              Crie categorias para organizar seus lançamentos, como por exemplo: compras para casa,
+              compras pessoais, transporte, etc.
+            </p>
             <button type="button" className="button button--primary" onClick={() => navigate('/categories/new')}>
               Criar primeira categoria
             </button>
