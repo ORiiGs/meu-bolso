@@ -16,7 +16,10 @@
   cursor: pointer;
 }
 
-.type-toggle__option input {
+.form .type-toggle__option input {
+  width: auto;
+  padding: 0;
+  box-shadow: none;
   accent-color: var(--primary);
 }
 
