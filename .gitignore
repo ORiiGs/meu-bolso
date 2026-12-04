@@ -7,3 +7,4 @@ dist/
 .vscode/
 .idea/
 run-mvn.sh
+.claude/
