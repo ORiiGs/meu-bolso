@@ -1,0 +1,33 @@
+.type-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.type-toggle__option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.type-toggle__option input {
+  accent-color: var(--primary);
+}
+
+.type-toggle__option--expense {
+  border-color: var(--expense);
+  background: rgba(248, 113, 113, 0.1);
+  color: var(--expense);
+}
+
+.type-toggle__option--income {
+  border-color: var(--income);
+  background: rgba(52, 211, 153, 0.1);
+  color: var(--income);
+}

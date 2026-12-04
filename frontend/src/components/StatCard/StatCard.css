@@ -1,0 +1,47 @@
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px;
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.stat-card__icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  font-size: 1.3rem;
+  background: var(--card-strong);
+}
+
+.stat-card small {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.stat-card strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 1.45rem;
+}
+
+.stat-card--income strong {
+  color: var(--income);
+}
+
+.stat-card--expense strong {
+  color: var(--expense);
+}
+
+.stat-card--negative {
+  border-color: rgba(248, 113, 113, 0.4);
+}
+
+.stat-card--negative strong {
+  color: var(--expense);
+}
