@@ -12,6 +12,7 @@ import com.meubolso.entity.AppUser;
 import com.meubolso.entity.Category;
 import com.meubolso.exception.ResourceNotFoundException;
 import com.meubolso.repository.CategoryRepository;
+import com.meubolso.repository.TransactionRepository;
 
 import lombok.RequiredArgsConstructor;
 
@@ -20,6 +21,7 @@ import lombok.RequiredArgsConstructor;
 public class CategoryService {
 
     private final CategoryRepository categoryRepository;
+    private final TransactionRepository transactionRepository;
 
     public List<CategoryResponseDTO> findAll(AppUser appUser) {
         return categoryRepository.findByUser(appUser)
@@ -51,6 +53,9 @@ public class CategoryService {
     @Transactional
     public void delete(Long id, AppUser appUser) {
         Category category = findOwned(id, appUser);
+
+        // Apaga primeiro os lançamentos da categoria, depois a categoria.
+        transactionRepository.deleteByCategory(category);
         categoryRepository.delete(category);
     }
 
