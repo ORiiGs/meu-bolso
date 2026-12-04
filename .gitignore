@@ -3,8 +3,6 @@ target/
 dist/
 .env.local
 *.local
-.superpowers/
 .vscode/
 .idea/
-run-mvn.sh
-.claude/
+docs/
